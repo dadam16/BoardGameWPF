@@ -1,0 +1,36 @@
+﻿<Window x:Class="BoardGameWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BoardGameWPF"
+        mc:Ignorable="d"
+        Title="Társasjáték nyilvántartó" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Row="0" Margin="0,0,0,15">
+            
+        </StackPanel>
+
+        <StackPanel Grid.Row="1">
+            <TextBlock Text="Társasjáték neve: "/>
+            <TextBox x:Name="tb_nev"/>
+        </StackPanel>
+        <StackPanel Grid.Row="2">
+            <TextBlock Text="Kategória:"/>
+            <ListBox x:Name="lb_kategoria"/>
+        </StackPanel>
+        <StackPanel Grid.Row="3">
+            <TextBlock Text="Játékosok száma: "/>
+            <TextBox x:Name="tb_jatekosSzama"/>
+        </StackPanel>
+        <Button Grid.Row="4" x:Name="btn_felvetel" Content="Felvétel" Height="35" FontWeight="Bold" Click="btn_felvetel_Click"/>
+    </Grid>
+</Window>
